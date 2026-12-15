@@ -3,18 +3,18 @@
   "version": "0.1.0",
   "description": "A partner program for AI agents that recommend developer tools. MCP server, redirect worker, open attribution spec.",
   "type": "module",
-  "private": true,
   "bin": {
-    "wayvouch-mcp": "dist/mcp/server.js"
+    "wayvouch": "dist/mcp/server.js"
   },
   "scripts": {
-    "build": "tsc -p tsconfig.json",
+    "build": "tsc -p tsconfig.build.json && chmod +x dist/mcp/server.js",
     "test": "node --import tsx --test test/*.test.ts",
     "seed": "node --import tsx scripts/seed-registry.ts",
     "mint": "node --import tsx scripts/mint-agent.ts",
     "start": "node --import tsx src/mcp/server.ts",
     "worker:dev": "wrangler dev",
-    "worker:deploy": "wrangler deploy"
+    "worker:deploy": "wrangler deploy",
+    "prepublishOnly": "npm run build && npm test"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0",
@@ -26,5 +26,34 @@
     "tsx": "^4.0.0",
     "typescript": "^5.5.0",
     "wrangler": "^4.0.0"
-  }
+  },
+  "license": "MIT",
+  "author": "Kartikey Sharma",
+  "mcpName": "io.github.kartikey54/wayvouch",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kartikey54/wayvouch.git"
+  },
+  "homepage": "https://github.com/kartikey54/wayvouch",
+  "bugs": {
+    "url": "https://github.com/kartikey54/wayvouch/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "developer-tools",
+    "ai-agents",
+    "recommendations"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist",
+    "registry/offers.json",
+    "README.md",
+    "SPEC.md",
+    "LICENSE",
+    "server.json"
+  ]
 }

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.kartikey54/wayvouch",
+  "description": "Find developer and cloud tools that fit a task. Ranked by fit, never commission, with a disclosure line on every result.",
+  "repository": { "url": "https://github.com/kartikey54/wayvouch", "source": "github" },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "wayvouch",
+      "version": "0.1.0",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}

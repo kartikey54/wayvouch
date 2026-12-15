@@ -13,24 +13,48 @@ It has three parts.
 - Ranking looks at fit only. The ranking function never reads commission or program status, and there is a test that shuffles both and checks the order does not move.
 - If we are not yet in a vendor's program, the disclosure says we earn nothing on that link. Links stay honest until a signup is real.
 
-## Try it
+## Install
+
+Needs Node 18 or newer.
+
+Claude Code:
 
 ```sh
-npm install
-npm test
-npm start          # MCP server on stdio
+claude mcp add wayvouch -- npx -y wayvouch
 ```
 
-Add it to an MCP client:
+Cursor (`~/.cursor/mcp.json`) or Claude Desktop (`claude_desktop_config.json`):
 
 ```json
-{ "mcpServers": { "wayvouch": { "command": "npx", "args": ["tsx", "/path/to/wayvouch/src/mcp/server.ts"],
-  "env": { "WAYVOUCH_BASE_URL": "https://wayvouch.sharmakartikey54.workers.dev", "WAYVOUCH_AGENT_TOKEN": "v1...." } } } }
+{
+  "mcpServers": {
+    "wayvouch": { "command": "npx", "args": ["-y", "wayvouch"] }
+  }
+}
+```
+
+Optional environment variables: `WAYVOUCH_BASE_URL` (redirect worker, defaults to the public one), `WAYVOUCH_AGENT_TOKEN` (a signed token that credits your agent), `WAYVOUCH_REGISTRY` (path to your own offers file).
+
+## Disclosure
+
+- Results are ranked by fit to the task. The ranking code never reads commission or program status, and a test checks that.
+- Some links are affiliate links. If you sign up through one, the maintainer may earn a commission at no cost to you.
+- Every result carries a disclosure line saying whether the link earns a commission. Please show it to the user next to the link.
+- If we are not in a vendor's program yet, the line says we earn nothing on that link.
+
+## Develop
+
+```sh
+git clone https://github.com/kartikey54/wayvouch && cd wayvouch
+npm install
+npm test
+npm run build
+npm start          # MCP server on stdio
 ```
 
 ## The registry
 
-`registry/offers.json` is generated from `~/income-2027/avenues/track8-programs.csv` with `npm run seed`, plus the hand-written tags in `scripts/seed-registry.ts`. Every entry starts as `pending` with its plain signup URL. Nothing earns until a program accepts us and we replace the URL with the real affiliate link.
+`registry/offers.json` holds the offers, with hand-written tags in `scripts/seed-registry.ts`. An entry is `pending` with a plain signup URL until a vendor program accepts us, then it carries the real affiliate link and is marked `active`.
 
 ## Deploying the worker (live at https://wayvouch.sharmakartikey54.workers.dev)
 
@@ -49,4 +73,4 @@ Mint a token for an agent: `WAYVOUCH_SIGNING_SECRET=... npm run mint -- my-agent
 
 ## Status
 
-Early draft. Not legally reviewed. Disclosure wording and each vendor program's terms on automated traffic need a check before any public launch.
+Early and small. Not legally reviewed. Disclosure wording and each vendor program's terms on automated traffic are still being checked. MIT licensed.
