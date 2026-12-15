@@ -1,0 +1,31 @@
+name: Publish to MCP Registry
+
+on:
+  workflow_dispatch:
+  push:
+    tags: ["v*"]
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for the npm version
+        run: |
+          V=$(jq -r .version package.json)
+          for i in $(seq 1 30); do
+            [ "$(npm view wayvouch@$V version 2>/dev/null)" = "$V" ] && exit 0
+            sleep 20
+          done
+          echo "wayvouch@$V is not on npm yet"; exit 1
+      - name: Install mcp-publisher
+        run: |
+          curl -sL "https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz" | tar xz mcp-publisher
+      - name: Log in with GitHub OIDC
+        run: ./mcp-publisher login github-oidc
+      - name: Publish
+        run: ./mcp-publisher publish
