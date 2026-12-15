@@ -25,14 +25,14 @@ Add it to an MCP client:
 
 ```json
 { "mcpServers": { "wayvouch": { "command": "npx", "args": ["tsx", "/path/to/wayvouch/src/mcp/server.ts"],
-  "env": { "WAYVOUCH_BASE_URL": "https://your-worker.example", "WAYVOUCH_AGENT_TOKEN": "v1...." } } } }
+  "env": { "WAYVOUCH_BASE_URL": "https://wayvouch.sharmakartikey54.workers.dev", "WAYVOUCH_AGENT_TOKEN": "v1...." } } } }
 ```
 
 ## The registry
 
 `registry/offers.json` is generated from `~/income-2027/avenues/track8-programs.csv` with `npm run seed`, plus the hand-written tags in `scripts/seed-registry.ts`. Every entry starts as `pending` with its plain signup URL. Nothing earns until a program accepts us and we replace the URL with the real affiliate link.
 
-## Deploying the worker (not done yet)
+## Deploying the worker (live at https://wayvouch.sharmakartikey54.workers.dev)
 
 Everything here fits the Cloudflare free tier. Needs a one-time `npx wrangler login`.
 

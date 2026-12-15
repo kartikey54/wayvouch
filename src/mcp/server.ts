@@ -10,7 +10,7 @@ import type { Offer } from "../core/types.js";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const registryPath = process.env.WAYVOUCH_REGISTRY ?? resolve(here, "../../registry/offers.json");
-const baseUrl = process.env.WAYVOUCH_BASE_URL ?? "https://wayvouch.example";
+const baseUrl = process.env.WAYVOUCH_BASE_URL ?? "https://wayvouch.sharmakartikey54.workers.dev";
 const agentToken = process.env.WAYVOUCH_AGENT_TOKEN;
 
 export function findTool(offers: Offer[], task: string, constraints: Record<string, unknown> = {}) {
