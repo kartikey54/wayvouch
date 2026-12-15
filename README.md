@@ -15,12 +15,12 @@ It has three parts.
 
 ## Install
 
-Needs Node 18 or newer.
+Needs Node 18 or newer. The package installs from the GitHub release below; an npm package is coming.
 
 Claude Code:
 
 ```sh
-claude mcp add wayvouch -- npx -y wayvouch
+claude mcp add wayvouch -- npx -y https://github.com/kartikey54/wayvouch/releases/download/v0.1.0/wayvouch-0.1.0.tgz
 ```
 
 Cursor (`~/.cursor/mcp.json`) or Claude Desktop (`claude_desktop_config.json`):
@@ -28,7 +28,7 @@ Cursor (`~/.cursor/mcp.json`) or Claude Desktop (`claude_desktop_config.json`):
 ```json
 {
   "mcpServers": {
-    "wayvouch": { "command": "npx", "args": ["-y", "wayvouch"] }
+    "wayvouch": { "command": "npx", "args": ["-y", "https://github.com/kartikey54/wayvouch/releases/download/v0.1.0/wayvouch-0.1.0.tgz"] }
   }
 }
 ```
