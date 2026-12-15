@@ -14,7 +14,8 @@
     "start": "node --import tsx src/mcp/server.ts",
     "worker:dev": "wrangler dev",
     "worker:deploy": "wrangler deploy",
-    "prepublishOnly": "npm run build && npm test"
+    "prepublishOnly": "npm run build && npm test",
+    "prepare": "npm run build"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0",
