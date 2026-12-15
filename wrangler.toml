@@ -1,0 +1,9 @@
+name = "wayvouch"
+main = "worker/index.ts"
+compatibility_date = "2026-12-01"
+
+# Replace database_id after `wrangler d1 create wayvouch-db` (see README).
+[[d1_databases]]
+binding = "DB"
+database_name = "wayvouch-db"
+database_id = "REPLACE_AFTER_D1_CREATE"

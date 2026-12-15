@@ -1,0 +1,499 @@
+{
+  "generated_from": "track8-programs.csv",
+  "offers": [
+    {
+      "id": "digitalocean",
+      "name": "DigitalOcean",
+      "summary": "Simple cloud servers, managed Kubernetes and managed databases.",
+      "tags": [
+        "cloud hosting",
+        "vps",
+        "kubernetes",
+        "managed database",
+        "droplet",
+        "servers",
+        "object storage"
+      ],
+      "traits": {},
+      "affiliate_url": "https://ui.awin.com/merchant-profile/123996",
+      "affiliate_status": "pending",
+      "commission_note": "10% recurring for first 12 months of paying customer's spend (Awin profile); site says 'Anyone can join'"
+    },
+    {
+      "id": "cloudways",
+      "name": "Cloudways",
+      "summary": "Managed cloud hosting for PHP and WordPress sites on top of major clouds.",
+      "tags": [
+        "managed hosting",
+        "wordpress",
+        "php",
+        "cloud hosting"
+      ],
+      "traits": {},
+      "affiliate_url": "https://unified.cloudways.com/signup",
+      "affiliate_status": "pending",
+      "commission_note": "Slab up to $125/sale (1-5 customers to 46-80) or hybrid $30/sale + 7% lifetime recurring; 7% on sub-affiliates"
+    },
+    {
+      "id": "railway",
+      "name": "Railway",
+      "summary": "Deploy apps and databases from a repo with little setup.",
+      "tags": [
+        "app hosting",
+        "deploy",
+        "paas",
+        "database",
+        "backend hosting"
+      ],
+      "traits": {
+        "free_tier": true
+      },
+      "affiliate_url": "https://railway.com/account/referrals",
+      "affiliate_status": "pending",
+      "commission_note": "15% commission on first 12 months of invoices from referred customers"
+    },
+    {
+      "id": "netlify",
+      "name": "Netlify",
+      "summary": "Hosting and CI for static and frontend sites with serverless functions.",
+      "tags": [
+        "frontend hosting",
+        "static site",
+        "deploy",
+        "jamstack",
+        "serverless functions"
+      ],
+      "traits": {
+        "free_tier": true
+      },
+      "affiliate_url": "https://market.partnerstack.com/page/netlify",
+      "affiliate_status": "pending",
+      "commission_note": "20% for up to 2 years on new customers, renewals, expansions (self-serve and enterprise)"
+    },
+    {
+      "id": "n8n",
+      "name": "n8n",
+      "summary": "Workflow automation you can self-host or use in the cloud.",
+      "tags": [
+        "workflow automation",
+        "integrations",
+        "no-code",
+        "automation"
+      ],
+      "traits": {
+        "free_tier": true,
+        "self_hostable": true
+      },
+      "affiliate_url": "https://dash.partnerstack.com/application?company=n8n&group=affiliates2025",
+      "affiliate_status": "pending",
+      "commission_note": "30% of n8n Cloud net earnings for first 12 months"
+    },
+    {
+      "id": "kinsta",
+      "name": "Kinsta",
+      "summary": "Managed WordPress and app hosting on Google Cloud.",
+      "tags": [
+        "managed hosting",
+        "wordpress",
+        "application hosting",
+        "database hosting"
+      ],
+      "traits": {},
+      "affiliate_url": "https://affiliate.kinsta.com/register",
+      "affiliate_status": "pending",
+      "commission_note": "One-time $50 to $500 plus 10% monthly recurring for lifetime"
+    },
+    {
+      "id": "postmark",
+      "name": "Postmark",
+      "summary": "Transactional email with fast delivery and clear logs.",
+      "tags": [
+        "transactional email",
+        "email api",
+        "smtp",
+        "email delivery"
+      ],
+      "traits": {
+        "free_tier": true
+      },
+      "affiliate_url": "https://postmarkapp.com/lp/referral-partner-program",
+      "affiliate_status": "pending",
+      "commission_note": "20% of monthly revenue for first 12 months, paid after subscriber has paid 60 days"
+    },
+    {
+      "id": "bunny-net",
+      "name": "bunny.net",
+      "summary": "CDN, edge storage and DNS with simple pricing.",
+      "tags": [
+        "cdn",
+        "edge storage",
+        "dns",
+        "video streaming",
+        "object storage"
+      ],
+      "traits": {},
+      "affiliate_url": "https://dash.bunny.net/account/affiliate",
+      "affiliate_status": "pending",
+      "commission_note": "Up to $125 cash per referral based on referred customer's first-12-month spend, or up to $200 Bunny credits"
+    },
+    {
+      "id": "contabo",
+      "name": "Contabo",
+      "summary": "Low-cost virtual and dedicated servers.",
+      "tags": [
+        "vps",
+        "cheap hosting",
+        "dedicated server",
+        "cloud hosting",
+        "object storage"
+      ],
+      "traits": {},
+      "affiliate_url": "https://contabo.com/en/affiliate-program/",
+      "affiliate_status": "pending",
+      "commission_note": "Fixed per first order: e.g. EUR 20 Cloud VPS 4, EUR 40 Cloud VPS Plus 4 / VDS S; order must not cancel in 30 days"
+    },
+    {
+      "id": "uptimerobot",
+      "name": "UptimeRobot",
+      "summary": "Uptime and status monitoring with a free plan.",
+      "tags": [
+        "uptime monitoring",
+        "monitoring",
+        "status page",
+        "alerting"
+      ],
+      "traits": {
+        "free_tier": true
+      },
+      "affiliate_url": "https://app.getreditus.com/marketplace/uptimerobot",
+      "affiliate_status": "pending",
+      "commission_note": "20% lifetime recurring on full-price payments"
+    },
+    {
+      "id": "hostinger",
+      "name": "Hostinger",
+      "summary": "Budget web hosting and VPS.",
+      "tags": [
+        "web hosting",
+        "vps",
+        "wordpress",
+        "cheap hosting"
+      ],
+      "traits": {},
+      "affiliate_url": "https://affiliates.hostinger.com",
+      "affiliate_status": "pending",
+      "commission_note": "40% to 60% on special offers, 12 month+ initial purchases; max $300 per sale on revenue share; no renewals"
+    },
+    {
+      "id": "zapier",
+      "name": "Zapier",
+      "summary": "No-code automation across thousands of apps.",
+      "tags": [
+        "workflow automation",
+        "integrations",
+        "no-code",
+        "automation"
+      ],
+      "traits": {
+        "free_tier": true
+      },
+      "affiliate_url": "https://market.partnerstack.com/page/zapier",
+      "affiliate_status": "pending",
+      "commission_note": "$100 per new customer who upgrades to paid plan"
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel",
+      "summary": "Frontend cloud for Next.js and other web frameworks.",
+      "tags": [
+        "frontend hosting",
+        "nextjs",
+        "deploy",
+        "serverless functions",
+        "edge"
+      ],
+      "traits": {
+        "free_tier": true
+      },
+      "affiliate_url": "https://vercel.com/legal/affiliate-marketing-terms",
+      "affiliate_status": "pending",
+      "commission_note": "Commission or credits per Program Guidelines; fees one-time unless stated; Vercel may cap earnings"
+    },
+    {
+      "id": "webflow",
+      "name": "Webflow",
+      "summary": "Visual website builder with hosting and a CMS.",
+      "tags": [
+        "website builder",
+        "no-code",
+        "cms",
+        "marketing site"
+      ],
+      "traits": {
+        "free_tier": true
+      },
+      "affiliate_url": "https://webflow.com/solutions/affiliates",
+      "affiliate_status": "pending",
+      "commission_note": "50% revenue share up to 12 months (Pro +10%, Premium +15% on renewal year 2)"
+    },
+    {
+      "id": "wp-engine",
+      "name": "WP Engine",
+      "summary": "Managed WordPress hosting.",
+      "tags": [
+        "managed hosting",
+        "wordpress",
+        "web hosting"
+      ],
+      "traits": {},
+      "affiliate_url": "https://wpengine.everflowclient.io/affiliate/signup",
+      "affiliate_status": "pending",
+      "commission_note": "One-time $100 (Lite) or $200 or first month (other plans) per sign-up; 35% StudioPress themes"
+    },
+    {
+      "id": "scalahosting",
+      "name": "ScalaHosting",
+      "summary": "Managed VPS and cloud hosting.",
+      "tags": [
+        "vps",
+        "managed hosting",
+        "web hosting",
+        "cloud hosting"
+      ],
+      "traits": {},
+      "affiliate_url": "https://www.scalahosting.com/affiliate.html",
+      "affiliate_status": "pending",
+      "commission_note": "Web hosting $50-$100/sale; VPS $120-$200/sale by monthly volume; up to $500 CPA"
+    },
+    {
+      "id": "hostwinds",
+      "name": "Hostwinds",
+      "summary": "VPS, dedicated and shared hosting.",
+      "tags": [
+        "vps",
+        "dedicated server",
+        "web hosting"
+      ],
+      "traits": {},
+      "affiliate_url": "https://www.hostwinds.com/affiliate-program",
+      "affiliate_status": "pending",
+      "commission_note": "10% recurring on qualifying payments for eligible new purchases"
+    },
+    {
+      "id": "ionos",
+      "name": "IONOS",
+      "summary": "Domains, web hosting and cloud servers.",
+      "tags": [
+        "domains",
+        "web hosting",
+        "vps",
+        "cloud hosting"
+      ],
+      "traits": {},
+      "affiliate_url": "https://affiliate.ionos.com/",
+      "affiliate_status": "pending",
+      "commission_note": "Fee per new customer's initial sale; rates in Affiliate Portal (unknown)"
+    },
+    {
+      "id": "mailersend",
+      "name": "MailerSend",
+      "summary": "Transactional email and SMS API.",
+      "tags": [
+        "transactional email",
+        "email api",
+        "smtp",
+        "sms"
+      ],
+      "traits": {
+        "free_tier": true
+      },
+      "affiliate_url": "https://www.mailersend.com/affiliate",
+      "affiliate_status": "pending",
+      "commission_note": "20% recurring for first 12 months"
+    },
+    {
+      "id": "mailtrap",
+      "name": "Mailtrap",
+      "summary": "Email testing sandbox and sending API.",
+      "tags": [
+        "email testing",
+        "transactional email",
+        "email api",
+        "smtp",
+        "sandbox"
+      ],
+      "traits": {
+        "free_tier": true
+      },
+      "affiliate_url": "https://mailtrap.firstpromoter.com/signup",
+      "affiliate_status": "pending",
+      "commission_note": "25% recurring commission per sale"
+    },
+    {
+      "id": "atatus",
+      "name": "Atatus",
+      "summary": "Application performance monitoring, logs and tracing.",
+      "tags": [
+        "apm",
+        "monitoring",
+        "log management",
+        "tracing",
+        "observability"
+      ],
+      "traits": {
+        "free_tier": true
+      },
+      "affiliate_url": "https://www.atatus.com/partner-program/",
+      "affiliate_status": "pending",
+      "commission_note": "Tiers 10% (1-10 referrals/yr), 15% (11-25), 20% (26+); page also says max 25% recurring (inconsistent)"
+    },
+    {
+      "id": "namecheap",
+      "name": "Namecheap",
+      "summary": "Domains, DNS and hosting.",
+      "tags": [
+        "domains",
+        "dns",
+        "web hosting",
+        "ssl"
+      ],
+      "traits": {},
+      "affiliate_url": "https://namecheap.com/affiliates/",
+      "affiliate_status": "pending",
+      "commission_note": "Rates not on KB page (third-party sources conflict, unverified)"
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "summary": "Docs, wikis and project tracking in one workspace.",
+      "tags": [
+        "documentation",
+        "wiki",
+        "project management",
+        "notes"
+      ],
+      "traits": {
+        "free_tier": true
+      },
+      "affiliate_url": "https://www.notion.com/affiliates",
+      "affiliate_status": "pending",
+      "commission_note": "Up to $50 per activated signup plus 20% of year-one revenue; page says NOT accepting new affiliates"
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB",
+      "summary": "Document database with a managed cloud service (Atlas).",
+      "tags": [
+        "document database",
+        "database",
+        "nosql",
+        "managed database"
+      ],
+      "traits": {
+        "free_tier": true,
+        "self_hostable": true
+      },
+      "affiliate_url": "https://market.partnerstack.com/program/mongodb",
+      "affiliate_status": "pending",
+      "commission_note": "Terms not shown on listing (third-party claims gift card per Atlas referral, unverified)"
+    },
+    {
+      "id": "vultr",
+      "name": "Vultr",
+      "summary": "Cloud compute, bare metal and managed Kubernetes in many regions.",
+      "tags": [
+        "cloud hosting",
+        "vps",
+        "kubernetes",
+        "bare metal",
+        "gpu"
+      ],
+      "traits": {},
+      "affiliate_url": "https://www.vultr.com/company/referral-program/",
+      "affiliate_status": "pending",
+      "commission_note": "Up to $100 one-time per referred customer, active 30+ days (third-party listing; official page blocked, unverified)"
+    },
+    {
+      "id": "fly-io",
+      "name": "Fly.io",
+      "summary": "Run containers close to users on a global network.",
+      "tags": [
+        "app hosting",
+        "containers",
+        "deploy",
+        "edge",
+        "global deployment"
+      ],
+      "traits": {},
+      "affiliate_url": "https://fly.io/user/referrals",
+      "affiliate_status": "pending",
+      "commission_note": "Both get $20 credit: referrer after referred pays first invoice of $5+; up to 5 credits/month; credits expire after 1 year; NOT cash"
+    },
+    {
+      "id": "akamai-cloud-linode",
+      "name": "Akamai Cloud (Linode)",
+      "summary": "Straightforward cloud compute, storage and Kubernetes.",
+      "tags": [
+        "cloud hosting",
+        "vps",
+        "kubernetes",
+        "object storage"
+      ],
+      "traits": {},
+      "affiliate_url": "https://login.linode.com/signup",
+      "affiliate_status": "pending",
+      "commission_note": "Referrer gets $25 credit after referee pays $25 and stays 90 days; referee gets $100 credit 60 days; NOT cash"
+    },
+    {
+      "id": "hetzner-cloud",
+      "name": "Hetzner Cloud",
+      "summary": "Low-cost cloud servers and dedicated hardware, mostly in Europe.",
+      "tags": [
+        "cloud hosting",
+        "vps",
+        "cheap hosting",
+        "dedicated server",
+        "kubernetes"
+      ],
+      "traits": {},
+      "affiliate_url": "https://www.hetzner.com/legal/referrals",
+      "affiliate_status": "pending",
+      "commission_note": "Credits for own account when referred new customers join (amounts not shown on fetched page)"
+    },
+    {
+      "id": "retool",
+      "name": "Retool",
+      "summary": "Build internal tools and admin panels quickly on top of your data.",
+      "tags": [
+        "internal tools",
+        "admin panel",
+        "low-code",
+        "dashboards"
+      ],
+      "traits": {
+        "free_tier": true
+      },
+      "affiliate_url": "https://retool.com/referral-program",
+      "affiliate_status": "pending",
+      "commission_note": "Reward when referred Team/Business cloud customers start paying; amount not verified; enterprise via separate partner incentive"
+    },
+    {
+      "id": "neon",
+      "name": "Neon",
+      "summary": "Serverless Postgres with branching.",
+      "tags": [
+        "postgres",
+        "database",
+        "serverless database",
+        "managed database",
+        "branching"
+      ],
+      "traits": {
+        "free_tier": true
+      },
+      "affiliate_url": "https://neon.com/programs/creators",
+      "affiliate_status": "pending",
+      "commission_note": "Not commission: fixed monthly GitHub Sponsors cash for 6-month term from annual pool of at least \\$200,000; optional credits up to \\$5,000"
+    }
+  ]
+}
