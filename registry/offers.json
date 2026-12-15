@@ -48,8 +48,8 @@
       "traits": {
         "free_tier": true
       },
-      "affiliate_url": "https://railway.com/account/referrals",
-      "affiliate_status": "pending",
+      "affiliate_url": "https://railway.com?referralCode=fyJFyO",
+      "affiliate_status": "active",
       "commission_note": "15% commission on first 12 months of invoices from referred customers"
     },
     {
@@ -132,8 +132,8 @@
         "object storage"
       ],
       "traits": {},
-      "affiliate_url": "https://dash.bunny.net/account/affiliate",
-      "affiliate_status": "pending",
+      "affiliate_url": "https://bunny.net?ref=ifawpm3o93",
+      "affiliate_status": "active",
       "commission_note": "Up to $125 cash per referral based on referred customer's first-12-month spend, or up to $200 Bunny credits"
     },
     {
@@ -165,8 +165,8 @@
       "traits": {
         "free_tier": true
       },
-      "affiliate_url": "https://app.getreditus.com/marketplace/uptimerobot",
-      "affiliate_status": "pending",
+      "affiliate_url": "https://uptimerobot.com/?red=wayvou",
+      "affiliate_status": "active",
       "commission_note": "20% lifetime recurring on full-price payments"
     },
     {

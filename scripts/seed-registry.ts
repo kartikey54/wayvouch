@@ -72,8 +72,8 @@ const offers = rows.map((r) => {
     summary: m.summary,
     tags: m.tags,
     traits: m.traits ?? {},
-    affiliate_url: r.signup_url,
-    affiliate_status: "pending" as const,
+    affiliate_url: r.affiliate_link || r.signup_url,
+    affiliate_status: (r.affiliate_link ? "active" : "pending") as "active" | "pending",
     commission_note: r.commission_terms,
   };
 });
