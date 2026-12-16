@@ -494,6 +494,242 @@
       "affiliate_url": "https://neon.com/programs/creators",
       "affiliate_status": "pending",
       "commission_note": "Not commission: fixed monthly GitHub Sponsors cash for 6-month term from annual pool of at least \\$200,000; optional credits up to \\$5,000"
+    },
+    {
+      "id": "firecrawl",
+      "name": "Firecrawl",
+      "summary": "Web crawling and scraping API that returns clean data for LLMs.",
+      "tags": [
+        "web scraping",
+        "crawling",
+        "llm data",
+        "api",
+        "ai agents"
+      ],
+      "traits": {
+        "free_tier": true,
+        "open_source": true
+      },
+      "affiliate_url": "https://firecrawl.link/kartikey-sharma",
+      "affiliate_status": "active",
+      "commission_note": "25% 12 months then 15%"
+    },
+    {
+      "id": "runpod",
+      "name": "Runpod",
+      "summary": "On-demand GPU pods and serverless GPU endpoints.",
+      "tags": [
+        "gpu cloud",
+        "gpu",
+        "serverless gpu",
+        "ai inference",
+        "ml training"
+      ],
+      "traits": {},
+      "affiliate_url": "https://runpod.io?ref=k6fd8psw",
+      "affiliate_status": "active",
+      "commission_note": "10% of spend for 6 months"
+    },
+    {
+      "id": "hosting-com",
+      "name": "hosting.com",
+      "summary": "Web hosting, VPS and cloud servers (formerly A2 Hosting).",
+      "tags": [
+        "web hosting",
+        "vps",
+        "cloud hosting",
+        "wordpress"
+      ],
+      "traits": {},
+      "affiliate_url": "https://my.hosting.com/aff/2d3edbe26448434dc906af6d037ebf8f5917d143",
+      "affiliate_status": "active",
+      "commission_note": "Reviews say $85-140 per sale; no official rate"
+    },
+    {
+      "id": "vast-ai",
+      "name": "Vast.ai",
+      "summary": "Marketplace for renting GPU machines by the hour.",
+      "tags": [
+        "gpu cloud",
+        "gpu",
+        "cheap gpu",
+        "ai training",
+        "ml training"
+      ],
+      "traits": {},
+      "affiliate_url": "https://cloud.vast.ai/?ref_id=918674",
+      "affiliate_status": "active",
+      "commission_note": "3% of referred spend for life"
+    },
+    {
+      "id": "spheron-network",
+      "name": "Spheron Network",
+      "summary": "GPU cloud for AI workloads.",
+      "tags": [
+        "gpu cloud",
+        "gpu",
+        "ai inference",
+        "ml training"
+      ],
+      "traits": {},
+      "affiliate_url": "https://www.spheron.network/?via=kartikey",
+      "affiliate_status": "active",
+      "commission_note": "2% of top-ups for 12 months"
+    },
+    {
+      "id": "rosehosting",
+      "name": "RoseHosting",
+      "summary": "Managed Linux VPS hosting.",
+      "tags": [
+        "vps",
+        "managed hosting",
+        "linux",
+        "web hosting"
+      ],
+      "traits": {},
+      "affiliate_url": "https://secure.rosehosting.com/clientarea/?affid=2839",
+      "affiliate_status": "active",
+      "commission_note": "$50-500 per order plus 10% of invoices for life"
+    },
+    {
+      "id": "firevps",
+      "name": "FireVPS",
+      "summary": "Budget VPS and RDP servers.",
+      "tags": [
+        "vps",
+        "cheap hosting",
+        "rdp",
+        "servers"
+      ],
+      "traits": {},
+      "affiliate_url": "https://clients.firevps.net/aff.php?aff=126",
+      "affiliate_status": "active",
+      "commission_note": "20% recurring"
+    },
+    {
+      "id": "softshellweb",
+      "name": "SoftShellWeb",
+      "summary": "VPS and cloud hosting.",
+      "tags": [
+        "vps",
+        "cloud hosting",
+        "cheap hosting"
+      ],
+      "traits": {},
+      "affiliate_url": "https://softshellweb.com/client/aff.php?aff=525",
+      "affiliate_status": "active",
+      "commission_note": "10% recurring"
+    },
+    {
+      "id": "ramnode",
+      "name": "RamNode",
+      "summary": "Low-cost VPS hosting.",
+      "tags": [
+        "vps",
+        "cheap hosting",
+        "servers"
+      ],
+      "traits": {},
+      "affiliate_url": "https://ramnode.com/?ref=A986937",
+      "affiliate_status": "active",
+      "commission_note": "30-40%"
+    },
+    {
+      "id": "appwrite-cloud",
+      "name": "Appwrite Cloud",
+      "summary": "Open-source backend with auth, database, storage and functions.",
+      "tags": [
+        "backend as a service",
+        "auth",
+        "database",
+        "serverless functions",
+        "storage"
+      ],
+      "traits": {
+        "free_tier": true,
+        "open_source": true,
+        "self_hostable": true
+      },
+      "affiliate_url": "https://appwrite.io/i/fDJSAZFT",
+      "affiliate_status": "active",
+      "commission_note": "$15 credits per Pro upgrade"
+    },
+    {
+      "id": "instatus",
+      "name": "Instatus",
+      "summary": "Hosted status pages and incident communication.",
+      "tags": [
+        "status page",
+        "incident management",
+        "uptime",
+        "monitoring"
+      ],
+      "traits": {
+        "free_tier": true
+      },
+      "affiliate_url": "https://instatus.com?via=sharmakartikey54-gmail-com",
+      "affiliate_status": "active",
+      "commission_note": "30% recurring"
+    },
+    {
+      "id": "uptimia",
+      "name": "Uptimia",
+      "summary": "Website uptime and performance monitoring.",
+      "tags": [
+        "uptime monitoring",
+        "monitoring",
+        "alerting",
+        "website performance"
+      ],
+      "traits": {},
+      "affiliate_url": "https://www.uptimia.com/?via=kartikey-4285ff",
+      "affiliate_status": "active",
+      "commission_note": "30% lifetime"
+    },
+    {
+      "id": "novita-ai",
+      "name": "Novita AI",
+      "summary": "GPU cloud and inference API for open models.",
+      "tags": [
+        "ai inference",
+        "gpu cloud",
+        "llm api",
+        "serverless gpu"
+      ],
+      "traits": {},
+      "affiliate_url": "https://novita.ai/?ref=mwrizdn&utm_source=affiliate",
+      "affiliate_status": "active",
+      "commission_note": "10% of usage for 180 days"
+    },
+    {
+      "id": "rapidnative",
+      "name": "RapidNative",
+      "summary": "Generate React Native mobile apps from prompts.",
+      "tags": [
+        "ai app builder",
+        "react native",
+        "mobile app",
+        "prototyping"
+      ],
+      "traits": {},
+      "affiliate_url": "https://rapidnative.com?via=kartikey",
+      "affiliate_status": "active",
+      "commission_note": "30% recurring 12 months"
+    },
+    {
+      "id": "julius-ai",
+      "name": "Julius AI",
+      "summary": "AI assistant for analysing data, spreadsheets and charts.",
+      "tags": [
+        "data analysis",
+        "ai assistant",
+        "charts",
+        "spreadsheets"
+      ],
+      "traits": {},
+      "affiliate_url": "https://julius.dub.link/kartikey-sharma",
+      "affiliate_status": "active",
+      "commission_note": "50% for 12 months, cap $25,000"
     }
   ]
 }

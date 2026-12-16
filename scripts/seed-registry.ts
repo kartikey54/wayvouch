@@ -38,6 +38,21 @@ const META: Record<string, Meta> = {
   "hetzner": { name: "Hetzner Cloud", summary: "Low-cost cloud servers and dedicated hardware, mostly in Europe.", tags: ["cloud hosting", "vps", "cheap hosting", "dedicated server", "kubernetes"] },
   retool: { name: "Retool", summary: "Build internal tools and admin panels quickly on top of your data.", tags: ["internal tools", "admin panel", "low-code", "dashboards"], traits: { free_tier: true } },
   neon: { name: "Neon", summary: "Serverless Postgres with branching.", tags: ["postgres", "database", "serverless database", "managed database", "branching"], traits: { free_tier: true } },
+  firecrawl: { name: "Firecrawl", summary: "Web crawling and scraping API that returns clean data for LLMs.", tags: ["web scraping", "crawling", "llm data", "api", "ai agents"], traits: { free_tier: true, open_source: true } },
+  runpod: { name: "Runpod", summary: "On-demand GPU pods and serverless GPU endpoints.", tags: ["gpu cloud", "gpu", "serverless gpu", "ai inference", "ml training"] },
+  "hosting.com": { name: "hosting.com", summary: "Web hosting, VPS and cloud servers (formerly A2 Hosting).", tags: ["web hosting", "vps", "cloud hosting", "wordpress"] },
+  "vast.ai": { name: "Vast.ai", summary: "Marketplace for renting GPU machines by the hour.", tags: ["gpu cloud", "gpu", "cheap gpu", "ai training", "ml training"] },
+  spheron: { name: "Spheron Network", summary: "GPU cloud for AI workloads.", tags: ["gpu cloud", "gpu", "ai inference", "ml training"] },
+  rosehosting: { name: "RoseHosting", summary: "Managed Linux VPS hosting.", tags: ["vps", "managed hosting", "linux", "web hosting"] },
+  firevps: { name: "FireVPS", summary: "Budget VPS and RDP servers.", tags: ["vps", "cheap hosting", "rdp", "servers"] },
+  softshellweb: { name: "SoftShellWeb", summary: "VPS and cloud hosting.", tags: ["vps", "cloud hosting", "cheap hosting"] },
+  ramnode: { name: "RamNode", summary: "Low-cost VPS hosting.", tags: ["vps", "cheap hosting", "servers"] },
+  appwrite: { name: "Appwrite Cloud", summary: "Open-source backend with auth, database, storage and functions.", tags: ["backend as a service", "auth", "database", "serverless functions", "storage"], traits: { free_tier: true, open_source: true, self_hostable: true } },
+  instatus: { name: "Instatus", summary: "Hosted status pages and incident communication.", tags: ["status page", "incident management", "uptime", "monitoring"], traits: { free_tier: true } },
+  uptimia: { name: "Uptimia", summary: "Website uptime and performance monitoring.", tags: ["uptime monitoring", "monitoring", "alerting", "website performance"] },
+  "novita ai": { name: "Novita AI", summary: "GPU cloud and inference API for open models.", tags: ["ai inference", "gpu cloud", "llm api", "serverless gpu"] },
+  rapidnative: { name: "RapidNative", summary: "Generate React Native mobile apps from prompts.", tags: ["ai app builder", "react native", "mobile app", "prototyping"] },
+  "julius ai": { name: "Julius AI", summary: "AI assistant for analysing data, spreadsheets and charts.", tags: ["data analysis", "ai assistant", "charts", "spreadsheets"] },
 };
 
 function parseCsv(text: string): Record<string, string>[] {
